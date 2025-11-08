@@ -1,0 +1,7 @@
+############# Login Manager ###########
+lightdm
+lightdm-gtk-greeter
+lightdm-gtk-greeter-settings
+light-locker
+#gdm3
+#sddm

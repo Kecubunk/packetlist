@@ -1,0 +1,55 @@
+# --- Essential Apps ---
+# --- Text-Editor ---
+#gnome-text-editor
+#mousepad
+#kate
+#pluma
+#micro
+feathernotes	
+feathernotes-l10n
+featherpad
+featherpad-l10n	
+
+# --- File Manager ---
+thunar	
+thunar-archive-plugin:amd64	
+thunar-data	
+thunar-media-tags-plugin:amd64	
+thunar-volman	
+#nemo
+#ranger
+
+# --- Terminal ---
+#gnome-terminal
+xfce4-terminal
+#kitty
+
+# --- Graphics
+gimp
+#cheese
+
+#Office
+libreoffice
+
+# ---- Audio Apps ---
+ncmpcpp
+ffmpegthumbnailer
+
+# --- Development ---
+thonny
+
+# ------------------------- #
+
+# --- OpenBox ---
+openbox
+obconf
+#obmenu-generator
+rofi
+polybar
+tint2
+wmctrl
+nitrogen
+picom
+dunst
+xdotool
+
